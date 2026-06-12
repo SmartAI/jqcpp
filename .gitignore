@@ -1,0 +1,30 @@
+# Build outputs
+build/
+build-*/
+out/
+tmp_cmake/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Testing/
+bin/
+jqcpp
+
+# Editor and tooling state
+.cache/
+.vscode/
+.idea/
+compile_commands.json
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*secret*
+*credential*
